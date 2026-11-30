@@ -10,7 +10,7 @@ def NULL_not_found(object: Any) -> int:
         print("Zero: ", object, type(object))
     elif (object == ""):
         print("Empty: ", type(object))
-    elif (type(object) is False):
+    elif (type(object) is bool and object == False):
         print("Fake: ", object, type(object))
     else:
         print("Type not found")
