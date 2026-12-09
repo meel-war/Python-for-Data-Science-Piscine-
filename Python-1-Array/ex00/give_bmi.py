@@ -1,5 +1,7 @@
 def give_bmi(height: list[int | float],
              weight: list[int | float]) -> list[int | float]:
+    """Calculate BMI values from height and weight lists.
+    Return the BMI results or None if the inputs are invalid."""
     try:
         result = []
 
@@ -31,6 +33,8 @@ def give_bmi(height: list[int | float],
 
 
 def apply_limit(bmi: list[int | float], limit: int) -> list[bool]:
+    """Check whether each BMI value exceeds the given limit.
+    Return a list of booleans or None if the inputs are invalid."""
     try:
         if type(bmi) is not list:
             raise TypeError("BMI must be a list !")
