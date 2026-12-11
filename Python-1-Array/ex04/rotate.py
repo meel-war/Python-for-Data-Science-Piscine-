@@ -13,6 +13,7 @@ def ft_rotate(path: str):
             raise ValueError("image could not be loaded")
         img = img[100:500, 450:850]
         img = np.array(Image.fromarray(img).convert("L"))
+        img = img[:, :, np.newaxis]
         row, column = img.shape
         print(img)
         rotated_img = np.empty((column, row), dtype=img.dtype)

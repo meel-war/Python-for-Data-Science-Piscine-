@@ -14,6 +14,7 @@ def ft_zoom(path: str):
         print(img)
         img = img[100:500, 450:850]
         img = np.array(Image.fromarray(img).convert("L"))
+        img = img[:, :, np.newaxis]
         print(f"New shape after slicing: {img.shape}")
         print(img)
         plt.imshow(img, cmap="gray")
